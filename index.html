@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuadrante Alex</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+  <h1>Cuadrante Alex</h1>
+
+<!-- PANTALLA 1 -->
+<div id="screenAdjust">
+
+  <p>
+    Sube un cuadrante y reorganiza las columnas como quieras.
+  </p>
+
+  <p class="instructions">
+    Mueve los puntos rojos para marcar las columnas.
+    <br><br>
+    Mueve los puntos verdes para marcar el inicio y final de la tabla.
+  </p>
+
+  <input type="file" id="upload" accept="image/*">
+
+  <canvas id="canvas"></canvas>
+
+  <button id="createColumns">Crear columnas</button>
+
+</div>
+
+<!-- PANTALLA 2 -->
+<div id="screenOrder" style="display:none;">
+
+  <p class="instructions">
+    Mantén pulsada una columna y arrástrala para cambiar el orden.
+  </p>
+
+  <button id="backToAdjust">Atrás</button>
+  <button id="showResult">Ver resultado</button>
+
+  <div id="columnsContainer"></div>
+
+</div>
+
+<!-- PANTALLA 3 -->
+<div id="screenResult" style="display:none;">
+
+  <p class="instructions">
+    Este es el cuadrante final reorganizado.
+  </p>
+
+  <button id="backToOrder">Atrás</button>
+  <button id="downloadImage">Guardar imagen</button>
+  <button id="downloadPdf">Guardar PDF</button>
+
+  <div id="resultPreview"></div>
+
+</div>
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
